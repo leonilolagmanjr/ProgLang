@@ -1,0 +1,11 @@
+num age :: 21 |
+txt name :: "Nova" |
+flux student :: true |
+display "Name:" |
+display name |
+display "Age:" |
+display age |
+display "Student Status:" |
+display student |
+::
+
